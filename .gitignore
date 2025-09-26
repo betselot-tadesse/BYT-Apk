@@ -1,0 +1,28 @@
+# IDE / project files
+*.iml
+/.idea/
+/.gradle
+/local.properties
+
+# OS files
+.DS_Store
+
+# Build folders
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Node dependencies
+node_modules/
+
+# Local logs
+*.log
+
+# Android Studio specific
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
